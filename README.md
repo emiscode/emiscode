@@ -1,49 +1,19 @@
-<div align="center">
-
 # Emilio Scodeler
 
-### Independent Software Engineer — [Email](mailto:emiscode@gmail.com) · [LinkedIn](https://www.linkedin.com/in/emilio-scodeler/)
-#### Product Engineering · Automation · Integrations · AI Workflows
+**Senior Full-Stack Software Engineer** · Pouso Alegre, Brazil
 
+I build web products with TypeScript, Node.js, React and Next.js. I especially enjoy the part where systems meet: getting a job application from an external board into a recruiter's workflow, or bringing a 3D renderer into a web app that tattoo artists can use.
 
-</div>
+## Selected work
 
----
+- **Recruiting at Sólides.** I launched a Google for Jobs integration and improved the Catho and Indeed integrations, contributing to a 10% increase in applicant volume. I replaced the legacy Catho connector with Node.js and AWS Lambda and raised frontend integration test coverage from 30% to 80% with Jest.
+- **Product engineering at Cheesecake Labs.** I integrated Unity into a Next.js app so tattoo artists could preview designs on 3D human models. On a farm-management platform, I work on georeferenced map imports, pasture movements and machinery maintenance.
+- **AI integrations at AE Studio.** I connected Azure speech-to-text and ElevenLabs voice services to an education product. I also built a Figma plugin that used OpenAI to generate React components and Tailwind CSS from design inputs.
 
-## Profile
+My day-to-day tools include REST and GraphQL APIs, PostgreSQL, AWS Lambda and SQS. Earlier in my career, I built telecom software for Ericsson at Inatel and went on to lead the engineering team.
 
-I help companies ship reliably—turning MVPs into production systems and making weekly releases boring instead of risky. Based in Brazil and available for collaboration across US and European time zones.
+## Contact
 
-I work independently through direct B2B engagements, usually long-term, with companies and teams that value autonomy, ownership, and clear communication.
+I'm based in Brazil and open to long-term remote contracts with US and European teams. I also work directly with businesses on automation and integrations through [EMIS Tecnologia](https://emistecnologia.com.br/).
 
-I bring ten years of software engineering experience across frontend, backend, cloud, data, integrations, and product delivery—on top of eight years in IT operations. That operational background helps me identify failure modes before they reach production.
-
-If you are deciding between adding headcount and bringing in someone who can own a product area end-to-end, send me a message.
-
-## SELECTED IMPACTS 
-
-- Sustained weekly production releases across SaaS and ed-tech platforms without freezing feature work.
-
-- Increased candidate acquisition by 10% for an HR-tech platform through custom integration workflows.
-
-- Implemented automated BDD coverage across critical business paths, improving release confidence and regression protection.
-
-- Built voice AI, payment, and cloud-storage integrations for fitness, ed-tech, and operations platforms.
-
-- Replaced a legacy integration service with an event-driven architecture, reducing maintenance friction and operational risk.
-
-
-## ENGINEERING CAPABILITIES
-
-Technologies are tools; what matters is solving the right problem.
-
-- Full-Stack Engineering: React, Next.js, Node.js, TypeScript, NestJS, and Python.
-
-- Architecture & Integrations: REST, GraphQL, BFFs, serverless systems, event-driven workflows, and third-party integrations.
-
-- AI & Automation: OpenAI, Azure AI, ElevenLabs, and AI-assisted products and workflows.
-
-- Cloud & Data: AWS, PostgreSQL, MongoDB, Prisma ORM, S3, SQS, and Lambda.
-
-- Quality & Delivery: End-to-end testing, BDD, Playwright, continuous delivery, and incremental releases.
-
+[Email](mailto:emiscode@gmail.com) · [LinkedIn](https://www.linkedin.com/in/emilio-scodeler/)
